@@ -1,64 +1,89 @@
-Privacy Policy for DTM Savollari
+# DTM Savollari: Maxfiylik siyosati / Privacy Policy
 
-Privacy Policy
+Oxirgi yangilanish / Last updated: 2026-11-03
 
-Solo Mobile Developer built the DTM Savollari app as an Ad Supported app. This SERVICE is provided by Solo Mobile Developer at no cost and is intended for use as is.
+## O'zbekcha
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+"DTM Savollari" ilovasini Muhammad Azizullo Gulomov ishlab chiqqan. Bu sahifada ilova qanday ma'lumotlarni yig'ishi, ulardan nima uchun foydalanishi va ularni qanday o'chirish mumkinligi yozilgan.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+### Qanday ma'lumotlar yig'iladi
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at DTM Quiz unless otherwise defined in this Privacy Policy.
+- Mehmon rejimi: ro'yxatdan o'tish shart emas. Ilova Firebase Authentication orqali tasodifiy anonim identifikator yaratadi.
+- Google yoki Apple orqali kirish (ixtiyoriy): hisob identifikatori, elektron pochta va ism. Apple orqali kirganda pochtangizni yashirishingiz mumkin.
+- Profil va reyting (ixtiyoriy): to'liq ism, foydalanuvchi nomi, umumiy va haftalik ball, profil yaratilgan sana. Ism, foydalanuvchi nomi va ballar reytingda boshqa foydalanuvchilarga ko'rinadi.
+- Foydalanish ma'lumotlari: Google Analytics for Firebase boshlangan va tugatilgan testlar, fanlar, ochilgan ekranlar, qurilma va ilova haqidagi umumiy ma'lumotlar hamda ilova nusxasi identifikatorini yig'adi. Unga ismingiz yoki pochtangiz yuborilmaydi.
+- Xato hisobotlari: ilova ishdan chiqqanda Firebase Crashlytics qurilma modeli, tizim versiyasi va xato tafsilotlarini yuboradi.
+- Reklama: Google AdMob reklama ko'rsatish uchun IP manzil, qurilma ma'lumotlari va reklama identifikatoridan foydalanishi mumkin. iOS'da reklama identifikatori faqat siz kuzatuvga ruxsat bersangiz ishlatiladi.
+- Bildirishnomalar: Firebase Cloud Messaging umumiy xabarlar yuborish uchun qurilma tokenidan foydalanadi. Kunlik eslatmalar qurilmaning o'zida rejalashtiriladi.
+- Premium obuna: to'lovni Apple yoki Google amalga oshiradi, karta ma'lumotlari bizga kelmaydi. Ilova obuna faol yoki faol emasligini qurilmada saqlaydi va xarid bosqichlarini (tanlangan reja, muvaffaqiyat, bekor qilish, xato) Analytics'ga yuboradi.
 
-Information Collection and Use
+Test natijalari, xatolar daftari, kunlik seriya va sozlamalar qurilmangizda saqlanadi.
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+### Nima uchun foydalaniladi
 
-The app does use third-party services that may collect information used to identify you.
+Testlar va reytingni ishlatish, ilovani yaxshilash, xatolarni tuzatish, reklama ko'rsatish va obunani ta'minlash uchun.
 
-Link to the privacy policy of third-party service providers used by the app
+### Kim bilan ulashiladi
 
-Google Play Services
-AdMob
-Google Analytics for Firebase
-Log Data
+Ma'lumotlar sotilmaydi. Ularni faqat xizmat ko'rsatuvchilar qayta ishlaydi: Google (Firebase, AdMob, Google orqali kirish, Google Play) va Apple (Apple orqali kirish, App Store).
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+- Google: https://policies.google.com/privacy
+- Firebase: https://firebase.google.com/support/privacy
+- Apple: https://www.apple.com/legal/privacy/
 
-Cookies
+### Ma'lumotlarni o'chirish
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+Hisob sozlamalaridan hisobingizni o'chirishingiz mumkin: profil, foydalanuvchi nomi va hisob o'chiriladi. Ilovani o'chirsangiz, qurilmadagi ma'lumotlar ham o'chadi. Analytics va xato hisobotlari Google belgilagan muddat davomida saqlanadi.
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+Obuna hisob bilan birga bekor bo'lmaydi. Uni App Store yoki Google Play hisobingiz sozlamalarida bekor qiling.
 
-Service Providers
+### Bolalar
 
-I may employ third-party companies and individuals due to the following reasons:
+Ilova 13 yoshga to'lmagan bolalarga mo'ljallanmagan. Bunday bola ma'lumot qoldirganini bilsangiz, yozing, ular o'chiriladi.
 
-To facilitate our Service;
-To provide the Service on our behalf;
-To perform Service-related services; or
-To assist us in analyzing how our Service is used.
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+### O'zgarishlar va aloqa
 
-Security
+Bu sahifa yangilanishi mumkin, yangi matn e'lon qilingan paytdan kuchga kiradi. Savollar uchun: gulomovmazizullo@gmail.com
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+## English
 
-Links to Other Sites
+DTM Savollari is developed by Muhammad Azizullo Gulomov. This page explains what the app collects, why, and how to delete it.
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+### What is collected
 
-Children’s Privacy
+- Guest use: no registration is needed. The app creates a random anonymous identifier through Firebase Authentication.
+- Signing in with Google or Apple (optional): an account identifier, email address and name. With Apple you can hide your email address.
+- Profile and leaderboard (optional): full name, username, total and weekly score, and the date the profile was created. Your name, username and scores are visible to other users on the leaderboard.
+- Usage data: Google Analytics for Firebase collects tests started and completed, subjects, screens opened, general device and app information, and an app instance identifier. Your name and email address are not sent to it.
+- Crash reports: when the app crashes, Firebase Crashlytics sends the device model, system version and details of the error.
+- Advertising: Google AdMob may use your IP address, device information and advertising identifier to show ads. On iOS the advertising identifier is only used if you allow tracking.
+- Notifications: Firebase Cloud Messaging uses a device token to send general messages. Daily reminders are scheduled on the device itself.
+- Premium subscription: Apple or Google takes the payment, and card details never reach us. The app stores on the device whether the subscription is active, and sends the steps of a purchase (plan chosen, success, cancellation, error) to Analytics.
 
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
+Test results, the mistakes notebook, your daily streak and settings are stored on your device.
 
-Changes to This Privacy Policy
+### Why it is used
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+To run the tests and the leaderboard, improve the app, fix errors, show ads and provide the subscription.
 
-This policy is effective as of 2023-01-10
+### Who it is shared with
 
-Contact Us
+Data is not sold. It is only processed by service providers: Google (Firebase, AdMob, Google Sign-In, Google Play) and Apple (Sign in with Apple, App Store).
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at gulomovmazizullo@gmail.com.
+- Google: https://policies.google.com/privacy
+- Firebase: https://firebase.google.com/support/privacy
+- Apple: https://www.apple.com/legal/privacy/
+
+### Deleting your data
+
+You can delete your account in the account settings, which removes your profile, username and account. Uninstalling the app removes the data on your device. Analytics data and crash reports are kept for the period Google sets.
+
+Deleting your account does not cancel a subscription. Cancel it in your App Store or Google Play account settings.
+
+### Children
+
+The app is not intended for children under 13. If you learn that such a child has provided data, write to us and it will be deleted.
+
+### Changes and contact
+
+This page may change, and a new version applies from when it is published. For questions: gulomovmazizullo@gmail.com
