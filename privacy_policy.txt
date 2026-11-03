@@ -1,24 +1,89 @@
-Privacy Policy
+DTM Savollari: Maxfiylik siyosati / Privacy Policy
 
-SaveVideoNoWatermark operates the SaveVideoNoWatermark mobile application (the "App"). This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our App and the choices you have associated with that data.
+Oxirgi yangilanish / Last updated: 2026-11-03
 
-We use your data to provide and improve the App. By using the App, you agree to the collection and use of information in accordance with this policy.
+O'zbekcha
 
-Information Collection and Use
-We do not collect any personally identifiable information from you when you use the App. However, the App may use third-party services that may collect information used to identify you.
+"DTM Savollari" ilovasini Muhammad Azizullo Gulomov ishlab chiqqan. Bu sahifada ilova qanday ma'lumotlarni yig'ishi, ulardan nima uchun foydalanishi va ularni qanday o'chirish mumkinligi yozilgan.
 
-Links to Other Sites
-The App may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+Qanday ma'lumotlar yig'iladi
 
-Google AdMob
-The App uses Google AdMob for serving advertisements. AdMob is provided by Google Inc. AdMob may use personal data for targeting and displaying personalized ads to users. AdMob may collect information about your device and its usage, including but not limited to your IP address, device identifiers, application usage data, and other non-personally identifiable information.
+- Mehmon rejimi: ro'yxatdan o'tish shart emas. Ilova Firebase Authentication orqali tasodifiy anonim identifikator yaratadi.
+- Google yoki Apple orqali kirish (ixtiyoriy): hisob identifikatori, elektron pochta va ism. Apple orqali kirganda pochtangizni yashirishingiz mumkin.
+- Profil va reyting (ixtiyoriy): to'liq ism, foydalanuvchi nomi, umumiy va haftalik ball, profil yaratilgan sana. Ism, foydalanuvchi nomi va ballar reytingda boshqa foydalanuvchilarga ko'rinadi.
+- Foydalanish ma'lumotlari: Google Analytics for Firebase boshlangan va tugatilgan testlar, fanlar, ochilgan ekranlar, qurilma va ilova haqidagi umumiy ma'lumotlar hamda ilova nusxasi identifikatorini yig'adi. Unga ismingiz yoki pochtangiz yuborilmaydi.
+- Xato hisobotlari: ilova ishdan chiqqanda Firebase Crashlytics qurilma modeli, tizim versiyasi va xato tafsilotlarini yuboradi.
+- Reklama: Google AdMob reklama ko'rsatish uchun IP manzil, qurilma ma'lumotlari va reklama identifikatoridan foydalanishi mumkin. iOS'da reklama identifikatori faqat siz kuzatuvga ruxsat bersangiz ishlatiladi.
+- Bildirishnomalar: Firebase Cloud Messaging umumiy xabarlar yuborish uchun qurilma tokenidan foydalanadi. Kunlik eslatmalar qurilmaning o'zida rejalashtiriladi.
+- Premium obuna: to'lovni Apple yoki Google amalga oshiradi, karta ma'lumotlari bizga kelmaydi. Ilova obuna faol yoki faol emasligini qurilmada saqlaydi va xarid bosqichlarini (tanlangan reja, muvaffaqiyat, bekor qilish, xato) Analytics'ga yuboradi.
 
-For more information on how Google uses your data when you use our App and how to control the information collected by Google, please refer to Google's Privacy Policy: Google Privacy Policy.
+Test natijalari, xatolar daftari, kunlik seriya va sozlamalar qurilmangizda saqlanadi.
 
-Changes to This Privacy Policy
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted on this page.
+Nima uchun foydalaniladi
 
-Contact Us
-If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at gulomovmazizullo@gmail.com.
+Testlar va reytingni ishlatish, ilovani yaxshilash, xatolarni tuzatish, reklama ko'rsatish va obunani ta'minlash uchun.
 
-By using the App, you acknowledge that you have read and understood this Privacy Policy and agree to its terms.
+Kim bilan ulashiladi
+
+Ma'lumotlar sotilmaydi. Ularni faqat xizmat ko'rsatuvchilar qayta ishlaydi: Google (Firebase, AdMob, Google orqali kirish, Google Play) va Apple (Apple orqali kirish, App Store).
+
+- Google: https://policies.google.com/privacy
+- Firebase: https://firebase.google.com/support/privacy
+- Apple: https://www.apple.com/legal/privacy/
+
+Ma'lumotlarni o'chirish
+
+Hisob sozlamalaridan hisobingizni o'chirishingiz mumkin: profil, foydalanuvchi nomi va hisob o'chiriladi. Ilovani o'chirsangiz, qurilmadagi ma'lumotlar ham o'chadi. Analytics va xato hisobotlari Google belgilagan muddat davomida saqlanadi.
+
+Obuna hisob bilan birga bekor bo'lmaydi. Uni App Store yoki Google Play hisobingiz sozlamalarida bekor qiling.
+
+Bolalar
+
+Ilova 13 yoshga to'lmagan bolalarga mo'ljallanmagan. Bunday bola ma'lumot qoldirganini bilsangiz, yozing, ular o'chiriladi.
+
+O'zgarishlar va aloqa
+
+Bu sahifa yangilanishi mumkin, yangi matn e'lon qilingan paytdan kuchga kiradi. Savollar uchun: gulomovmazizullo@gmail.com
+
+English
+
+DTM Savollari is developed by Muhammad Azizullo Gulomov. This page explains what the app collects, why, and how to delete it.
+
+What is collected
+
+- Guest use: no registration is needed. The app creates a random anonymous identifier through Firebase Authentication.
+- Signing in with Google or Apple (optional): an account identifier, email address and name. With Apple you can hide your email address.
+- Profile and leaderboard (optional): full name, username, total and weekly score, and the date the profile was created. Your name, username and scores are visible to other users on the leaderboard.
+- Usage data: Google Analytics for Firebase collects tests started and completed, subjects, screens opened, general device and app information, and an app instance identifier. Your name and email address are not sent to it.
+- Crash reports: when the app crashes, Firebase Crashlytics sends the device model, system version and details of the error.
+- Advertising: Google AdMob may use your IP address, device information and advertising identifier to show ads. On iOS the advertising identifier is only used if you allow tracking.
+- Notifications: Firebase Cloud Messaging uses a device token to send general messages. Daily reminders are scheduled on the device itself.
+- Premium subscription: Apple or Google takes the payment, and card details never reach us. The app stores on the device whether the subscription is active, and sends the steps of a purchase (plan chosen, success, cancellation, error) to Analytics.
+
+Test results, the mistakes notebook, your daily streak and settings are stored on your device.
+
+Why it is used
+
+To run the tests and the leaderboard, improve the app, fix errors, show ads and provide the subscription.
+
+Who it is shared with
+
+Data is not sold. It is only processed by service providers: Google (Firebase, AdMob, Google Sign-In, Google Play) and Apple (Sign in with Apple, App Store).
+
+- Google: https://policies.google.com/privacy
+- Firebase: https://firebase.google.com/support/privacy
+- Apple: https://www.apple.com/legal/privacy/
+
+Deleting your data
+
+You can delete your account in the account settings, which removes your profile, username and account. Uninstalling the app removes the data on your device. Analytics data and crash reports are kept for the period Google sets.
+
+Deleting your account does not cancel a subscription. Cancel it in your App Store or Google Play account settings.
+
+Children
+
+The app is not intended for children under 13. If you learn that such a child has provided data, write to us and it will be deleted.
+
+Changes and contact
+
+This page may change, and a new version applies from when it is published. For questions: gulomovmazizullo@gmail.com
