@@ -2,6 +2,8 @@
 
 Oxirgi yangilanish / Last updated: 2026-11-03
 
+Foydalanish shartlari / Terms of Service: <https://azizullo2003.github.io/DTM-Savollari/terms.html>
+
 ## O'zbekcha
 
 "DTM Savollari" ilovasini Muhammad Azizullo Gulomov ishlab chiqqan. Bu sahifada ilova qanday ma'lumotlarni yig'ishi, ulardan nima uchun foydalanishi va ularni qanday o'chirish mumkinligi yozilgan.
